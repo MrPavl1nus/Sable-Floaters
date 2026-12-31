@@ -7,10 +7,20 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 public class Config {
         private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
 
-        public static final ModConfigSpec.DoubleValue GENERAL_FLOATERS_FORCE = BUILDER
-                .comment("A floater force. Set is CAREFULLY")
-                .translation("sablefloaters.config.general_floater_force")
+        public static final ModConfigSpec.DoubleValue FLOATER_FORCE = BUILDER
+                .comment("A floater force multiplier. Set is CAREFULLY")
+                .translation("sablefloaters.config.floater_force")
                 .defineInRange("floaterForce", 1, 0, Double.MAX_VALUE);
+
+        public static final ModConfigSpec.DoubleValue BUNDLE_FLOATER_FORCE = BUILDER
+                .comment("A floater bundle force multiplier. Set is CAREFULLY")
+                .translation("sablefloaters.config.bundle_floater_force")
+                .defineInRange("bundleFloaterForce", 1, 0, Double.MAX_VALUE);
+
+        public static final ModConfigSpec.DoubleValue REINFORCED_FLOATER_FORCE = BUILDER
+                .comment("A reinforced floater force multiplier. Set is CAREFULLY")
+                .translation("sablefloaters.config.reinforced_floater_force")
+                .defineInRange("reinforcedFloaterForce", 1, 0, Double.MAX_VALUE);
 
         public static final ModConfigSpec.DoubleValue FLOATER_MAX_LOAD = BUILDER
                 .comment("A floater's max value of load")

@@ -8,8 +8,12 @@
   "item.sablefloaters.reinforced_wooden_floater": "Укреплённый деревянный поплавок",
   "block.sablefloaters.reinforced_wooden_floater": "Укреплённый деревянный поплавок",
 
-  "sablefloaters.config.general_floater_force": "Множитель силы поплавка",
-  "sablefloaters.config.general_floater_force.tooltip": "Множитель силы поплавка, НАСТРАИВАЙТЕ ОСТОРОЖНО",
+  "sablefloaters.config.floater_force": "Множитель силы деревянного поплавка",
+  "sablefloaters.config.floater_force.tooltip": "Множитель силы деревянного поплавка. НАСТРАИВАЙТЕ ОСТОРОЖНО",
+  "sablefloaters.config.bundle_floater_force": "Множитель силы связки поплавков",
+  "sablefloaters.config.bundle_floater_force.tooltip": "Множитель силы связки деревянных поплавков. НАСТРАИВАЙТЕ ОСТОРОЖНО",
+  "sablefloaters.config.reinforced_floater_force": "Множитель силы укреплённого поплавка",
+  "sablefloaters.config.reinforced_floater_force.tooltip": "Множитель силы укреплённого деревянного поплавка. НАСТРАИВАЙТЕ ОСТОРОЖНО",
 
   "sablefloaters.config.floater_damping_force": "Сила демпфера поплавка",
   "sablefloaters.config.floater_damping_force.tooltip": "Сила, стаблизирующая поплавок",

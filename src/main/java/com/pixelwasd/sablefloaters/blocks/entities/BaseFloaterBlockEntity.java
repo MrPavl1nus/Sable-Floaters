@@ -75,7 +75,7 @@ public class BaseFloaterBlockEntity extends BlockEntity implements BlockEntitySu
 
         final float gravityMagnitude = (float) DimensionPhysicsData.getGravity(worldLevel).length();
         final float buoyancyForce = (float) Math
-                .abs(load * gravityMagnitude * depth * Config.GENERAL_FLOATERS_FORCE.get() * timeStep)
+                .abs(load * gravityMagnitude * depth * FLOATER.getForceMultiplier() * timeStep)
                 * FLOATER.getBuoyancy();
 
         // Total
@@ -85,7 +85,7 @@ public class BaseFloaterBlockEntity extends BlockEntity implements BlockEntitySu
         final Quaterniond orientation = subLevel.logicalPose().orientation();
 
         final Vector3d worldForce = new Vector3d(0, totalForce, 0);
-        final Vector3d localForce = orientation.transformInverse(worldForce, new Vector3d()).mul(totalForce);
+        final Vector3d localForce = orientation.transformInverse(worldForce, new Vector3d());
 
         final Vector3d forcePoint = new Vector3d(localPos.getX() + 0.5, localPos.getY() + 0.5, localPos.getZ() + 0.5);
         forceGroup.applyAndRecordPointForce(forcePoint, localForce);
